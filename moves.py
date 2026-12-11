@@ -13,6 +13,7 @@ from pathlib import Path
 import edgar
 import extract
 import proxy
+import website
 
 FILINGS_DIR = Path(__file__).parent / "filings"
 
@@ -242,6 +243,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("index", help="build index.html from the briefings/ folder")
+    sub.add_parser("site", help="build the website site/index.html from the briefings/ folder")
     for cmd, help_ in [("fetch", "list recent 8-K Item 5.02 filings"),
                        ("extract", "save Item 5.02 text + JSON for each filing to filings/")]:
         f = sub.add_parser(cmd, help=help_)
@@ -256,6 +258,8 @@ def main():
 
     if args.cmd == "index":
         return build_index()
+    if args.cmd == "site":
+        return website.build_site()
     rows = fetch_502(args.days, args.refresh)
     if args.company:
         rows = [r for r in rows if args.company.lower() in r["company"].lower()]

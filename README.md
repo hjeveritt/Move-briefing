@@ -21,6 +21,7 @@ python moves.py extract --days 30 --company bellring   # save Item 5.02 text + J
 python moves.py extract            # last 7 days, all companies
 python moves.py extract --enrich   # also add officers' pay from the latest proxy (step 4)
 python moves.py index              # rebuild index.html from briefings/ (step 6)
+python moves.py site               # build the website site/index.html from briefings/
 ```
 
 ## Briefings (steps 5 and 6)
@@ -37,6 +38,13 @@ python moves.py index              # rebuild index.html from briefings/ (step 6)
 - `index.html` lists every briefing (company, person, role, move, filed date, state), with a text filter,
   a state filter and sortable columns. Open it locally; links go to the Markdown briefing and the 8-K.
 - Nothing is ever sent; outreach drafts are text only.
+
+## Website
+`python moves.py site` (code in `website.py`) builds `site/index.html`: one self-contained page with every
+briefing embedded. Host it on any static host, or open the file directly. It has a dark, portfolio-style
+work index with filters (leaving / joining / role change, state, search). Each card opens the full
+briefing at `#<briefing-file-name>`, with section links, the 8-K link and previous/next.
+Rebuild it after adding or editing briefings.
 
 ## Notes
 - Source: EDGAR full-text search (`efts.sec.gov/LATEST/search-index`), filtered to 8-K / 8-K/A main documents whose items include 5.02.
