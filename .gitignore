@@ -1,0 +1,4 @@
+.sec_user_agent
+cache/
+__pycache__/
+filings/*.txt.tmp
