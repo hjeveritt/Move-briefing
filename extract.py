@@ -113,7 +113,7 @@ Relations Audit Nominating Governance Chair Chairman Chairwoman Chairperson Inde
 Pursuant Under Following In On As Upon Prior Mr Ms Mrs Dr Registrant Partners Capital Energy Systems Services
 Proxy Statement Definitive Amended Restated Second First Third Clawback Agreements Merger Sub Acquisition Target
 Number Charter Amendment Authorized Share Increase Other Benefits International Transaction Bonus Gross Up
-Long Term Short Policy Good Reason Cause Management Transition Bankruptcy Filing Program Meeting Shareholders Stockholders Schedule Code Internal Revenue
+Long Term Short Policy Good Reason Cause Management Transition Bankruptcy Filing Workforce Platform Applications Program Meeting Shareholders Stockholders Schedule Code Internal Revenue
 """.split())
 
 DATE_RE = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4}"

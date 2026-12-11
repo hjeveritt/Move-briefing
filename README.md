@@ -19,6 +19,7 @@ python moves.py fetch --days 30 --state MO
 python moves.py fetch --refresh    # ignore the cache and re-download
 python moves.py extract --days 30 --company bellring   # save Item 5.02 text + JSON to filings/
 python moves.py extract            # last 7 days, all companies
+python moves.py extract --enrich   # also add officers' pay from the latest proxy (step 4)
 ```
 
 ## Notes
@@ -33,3 +34,12 @@ python moves.py extract            # last 7 days, all companies
     severance boilerplate and biography sentences are ignored;
   - defined dates ("effective as of the Effective Date") are resolved.
   - Compensation-only 5.02 filings usually show "(not detected)" or direction "unclear".
+- `--enrich` (step 4) finds each company's latest DEF 14A proxy and copies the person's most recent
+  Summary Compensation Table row into the JSON as `proxy_pay`: salary, bonus, stock and option awards,
+  non-equity incentive, pension/deferred comp, all other comp, total, fiscal year and the proxy link.
+  - Values are copied exactly as printed; nothing is computed. `adds_up` only checks that the columns sum
+    to the printed total (`false` = check the proxy; some proxies' own figures don't add up).
+  - `units` appears when the table is in thousands. `columns_note` appears when columns couldn't be
+    matched to headers; then only salary and total are kept.
+  - Directors are skipped (they're in the Director Compensation table instead). New hires usually show
+    "not a named executive officer". Proxies older than 2 years aren't used.
