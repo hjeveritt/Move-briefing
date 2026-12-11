@@ -1,0 +1,26 @@
+BNB Standard Corp (BNC) - 8-K filed 2026-12-10
+Source: https://www.sec.gov/Archives/edgar/data/1482541/000148254126000087/bnc-20261204.htm
+
+Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.
+
+(e)
+
+2026 Equity Incentive Plan
+
+At the Special Meeting of Stockholders of BNB Standard Corporation (the “Company”) held by live webcast at www.virtualshareholdermeeting.com/BNC2026 on December 4, 2026 (the “Special Meeting”), the Company’s stockholders approved the BNB Standard Corporation 2026 Equity Incentive Plan (as amended to date, the “2026 Plan”). The Board of Directors of the Company (the “Board”) adopted the 2026 Plan on June 29, 2026, subject to stockholder approval, and, upon the recommendation of the Compensation Committee of the Board (the “Compensation Committee”), amended it on October 12, 2026 and October 26, 2026. The 2026 Plan became effective upon stockholder approval on December 4, 2026 and will terminate on June 29, 2036, unless the Board terminates it sooner.
+
+Employees, non-employee directors and consultants of the Company are eligible to receive awards under the 2026 Plan. The 2026 Plan provides for incentive stock options, non-qualified stock options, stock appreciation rights, restricted stock awards, restricted stock unit awards and other equity-linked awards. The number of shares of the Company’s common stock that may be issued under the 2026 Plan may not exceed 3,801,989, subject to adjustment as provided in the 2026 Plan.
+
+A summary of the material terms of the 2026 Plan is set forth in the Company’s definitive proxy statement for the Special Meeting, filed with the Securities and Exchange Commission (the “SEC”) on October 28, 2026, under the caption “Proposal 2: Approval of the BNB Standard Corporation 2026 Equity Incentive Plan,” and is incorporated herein by reference. That summary and the description above do not purport to be complete and are qualified in their entirety by reference to the full text of the 2026 Plan, which is filed as Exhibit 10.1 to this Current Report on Form 8-K and incorporated herein by reference.
+
+Form of Restricted Stock Unit Award Agreement (Section 16 Officers) Under 2026 Plan
+
+On December 8, 2026, the Compensation Committee approved a Form of Restricted Stock Unit Award Agreement (Section 16 Officers) under the 2026 Plan for grants of restricted stock units (time- and performance-based) to the Company’s officers who are subject to Section 16 of the Securities Exchange Act of 1934, as amended. The form is filed as Exhibit 10.2 to this Current Report on Form 8-K and incorporated herein by reference.
+
+New Hire Grant to Chief Executive Officer
+
+On December 8, 2026, following stockholder approval of the 2026 Plan, the Compensation Committee granted Alex Odagiu, the Company’s Chief Executive Officer, the new hire grant of restricted stock units previously disclosed in the Company’s Current Report on Form 8-K filed with the SEC on October 19, 2026 (the “CEO Award”). The CEO Award was granted under the 2026 Plan and represents the contingent right to 1,219,361 shares of the Company’s common stock, equal to 2.5% of the shares of common stock outstanding immediately before the grant date.
+
+Forty percent of the CEO Award, or 487,744 restricted stock units, consists of time-based restricted stock units that vest 25% on October 19, 2027, the first anniversary of Mr. Odagiu’s appointment, and in equal quarterly installments over the following three years, subject to his continued service as the chief executive officer. Sixty percent of the CEO Award, or 731,617 restricted stock units, consists of performance stock units that can be earned on the basis of the Company’s share price measured in BNB (35%), net BNB per share (35%) and an income coverage ratio (30%) over measurement periods of one to three years. Once earned, the performance stock units vest on the same service-based schedule. The performance stock units are subject to a calculation schedule, agreed between the Compensation Committee and Mr. Odagiu before the grant date, that sets out the data sources, baselines and methods used to measure performance. The CEO Award is subject to the vesting and other terms provided for in Mr. Odagiu’s employment agreement upon a termination of his employment or a change in control of the Company as previously disclosed in the Company's Form 8-K filed with the SEC on October 19, 2026 .
+
+The CEO Award is evidenced by a Restricted Stock Unit Award Agreement (Section 16 Officers) and a Performance Stock Unit Award Agreement (Section 16 Officers), each dated December 8, 2026, between the Company and Mr. Odagiu. The foregoing description of the CEO Award does not purport to be complete and is qualified in its entirety by reference to those agreements, which are filed as Exhibits 10.3 and 10.4 to this Current Report on Form 8-K and incorporated herein by reference.

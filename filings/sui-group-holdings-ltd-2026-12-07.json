@@ -1,0 +1,47 @@
+{
+  "company": "SUI Group Holdings Ltd.",
+  "ticker": "SUIG",
+  "cik": "0001425355",
+  "state": "MN",
+  "city": "Wayzata",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "1.01",
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1425355/000114036126047087/ef20087227_8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1425355/000114036126047087/0001140361-26-047087-index.htm",
+  "accession": "0001140361-26-047087",
+  "section_file": "sui-group-holdings-ltd-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Marius Barnett",
+      "role": "Chief Executive Officer",
+      "direction": "joining",
+      "effective_date": "November 30, 2026",
+      "score": 31,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Douglas M. Polinsky",
+      "role": "Chief Executive Officer",
+      "direction": "leaving",
+      "effective_date": "November 30, 2026",
+      "score": 9,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Joseph A. Geraci, II",
+      "role": "Chief Executive Officer",
+      "direction": "leaving",
+      "effective_date": "November 30, 2026",
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

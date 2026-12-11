@@ -1,0 +1,38 @@
+{
+  "company": "KULR Technology Group, Inc.",
+  "ticker": "KULR",
+  "cik": "0001662684",
+  "state": "TX",
+  "city": "Webster",
+  "filing_date": "2026-12-08",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926135415/tm2631420d1_8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926135415/0001104659-26-135415-index.htm",
+  "accession": "0001104659-26-135415",
+  "section_file": "kulr-technology-group-inc-2026-12-08.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "William Walker",
+      "role": "Chief Technology Officer",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Peter J. Hughes",
+      "role": "director",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 12,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

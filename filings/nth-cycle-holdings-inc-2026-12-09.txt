@@ -1,0 +1,48 @@
+NTH CYCLE HOLDINGS, INC. (NTH) - 8-K filed 2026-12-09
+Source: https://www.sec.gov/Archives/edgar/data/2102713/000119312526492234/nth-20261203.htm
+
+Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.
+
+The information set forth above in the sections entitled “Directors and Executive Officers,” “Executive and Director Compensation,” “Certain Relationships and Related Party Transactions,” “Securities Authorized for Issuance Under Equity Compensation Plans” and “Indemnification of Directors and Officers” in Item 2.01 to this Current Report is incorporated herein by reference.
+
+Compensation Increases
+
+Effective as of the Closing, the Board approved increases in the annual base salaries, and established target annual bonus opportunities, for Legacy Nth Cycle’s named executive officers and the Company’s principal financial officer (each, an “Executive”), as follows: (i) for Ms. O’Connor, an increase in annual base salary from $261,000 to $450,000 and a target annual bonus of 75% of base salary, (ii) for Mr. Freeman, an increase in annual base salary from $235,000 to $430,000 and a target annual bonus of 60% of base salary and (iii) for Ms. Knesel, an increase in annual base salary from $287,000 to $380,000 and a target annual bonus of 50% of base salary, in each case subject to continued employment through the Closing.
+
+Nth Cycle Holdings, Inc. Executive Severance Plan
+
+On December 3, 2026, the Board adopted, effective as of the Closing, the Nth Cycle Holdings, Inc. Executive Severance Plan (the “Executive Severance Plan”). The Executive Severance Plan provides certain severance payments and benefits to the Chief Executive Officer of the Company and employees with a title of Vice President or higher who report directly to the Chief Executive Officer and are selected by the Compensation Committee to participate, in the event of a Non-CIC Termination or CIC Termination (each as defined below). The material terms and conditions of the Executive Severance Plan as they relate to the Executives, are described below.
+
+Under the Executive Severance Plan, in the event of an Executive’s termination of employment by the Company without “cause” or (for Ms. O’Connor) by the Executive for “good reason” (each as defined in the Executive Severance Plan), in either case, which is not a CIC Termination (each, a “Non-CIC Termination”), the Executive will be eligible to receive the following payments and benefits:
+
+(i)
+Continued payment of the Executive’s base salary for 15 months (for Ms. O’Connor) or 12 months (for Ms. Knesel and Mr. Freeman) following the Non-CIC Termination;
+
+(ii)
+Company-subsidized COBRA continuation for the Executive and the Executive’s covered dependents for up to 15 months (for Ms. O’Connor) or 12 months (for Ms. Knesel) following the Non-CIC Termination; and
+
+(iii)
+Each outstanding Company equity award held by the Executive as of the date of the Non-CIC Termination will be treated in accordance with the terms and conditions of the applicable Company equity plan and award agreement governing such equity award.
+
+In the event of the Executive’s termination of employment by the Company without cause or by the Executive for good reason, in either case, during the 12-month period following the consummation of a “change in control” of the Company (as defined in the 2026 Incentive Plan or a successor equity incentive plan) (each, a “CIC Termination”), the Executive will be eligible to receive the following payments and benefits (in lieu of the payments and benefits described above):
+
+(i)
+An amount equal to 18 months (for Ms. O’Connor) or 12 months (for Ms. Knesel and Mr. Freeman) of base salary, payable in a lump sum;
+
+(ii)
+Company-subsidized COBRA continuation for the Executive and the Executive’s covered dependents for up to 18 months (for Ms. O’Connor) or 12 months (for Ms. Knesel and Mr. Freeman) following the CIC Termination; and
+
+(iii)
+Except to the extent that the applicable Company equity plan or award agreement governing an equity award provides otherwise, full accelerated vesting of outstanding and unvested Company equity awards, with any performance goals applicable to such equity awards deemed achieved at the level specified in the applicable award agreement (or, in the absence of the award agreement setting forth the level at which the performance goals are deemed achieved, at target performance).
+
+The Executive’s right to receive the applicable severance payments and benefits is subject to the Executive’s execution, delivery and, as applicable, non-revocation of a general release of claims in favor of the Company and its affiliates, and continued compliance with any applicable restrictive covenants.
+
+Additionally, if any payments under the Executive Severance Plan, together with any other amounts paid to the Executive, would subject the Executive to an excise tax under Section 4999 of the Internal Revenue Code, such payments will be reduced to the extent that such reduction would produce a better net after-tax result for the Executive.
+
+The foregoing summary of the Executive Severance Plan is qualified in its entirety by reference to the full text of the Executive Severance Plan, a copy of which is attached hereto as Exhibit 10.13 and incorporated herein by reference.
+
+Nth Cycle Holdings, Inc. 2026 Incentive Award Plan
+
+At the Extraordinary General Meeting on December 1, 2026, the shareholders of Kensington considered and approved the 2026 Incentive Plan. The 2026 Incentive Plan was previously approved by the board of directors of Kensington, subject to shareholder approval, and became effective upon the date of the Closing.
+
+A summary of the terms of the 2026 Incentive Plan is set forth in the Proxy Statement/Prospectus in the section titled “Proposal No. 6 — The New Nth Cycle Incentive Plan Proposal,” which is incorporated herein by reference. Such summary and the foregoing description of the 2026 Incentive Plan are qualified in their entirety by reference to the full text of the 2026 Incentive Plan, a copy of which is attached hereto as Exhibit 10.5 and incorporated herein by reference.

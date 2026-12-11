@@ -1,0 +1,29 @@
+{
+  "company": "Feel The World, Inc.",
+  "ticker": "",
+  "cik": "0001690455",
+  "state": "CO",
+  "city": "Broomfield",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1690455/000107997326001590/ftw_8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1690455/000107997326001590/0001079973-26-001590-index.htm",
+  "accession": "0001079973-26-001590",
+  "section_file": "feel-the-world-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Rachel Wilkie",
+      "role": "Chief Growth Officer",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

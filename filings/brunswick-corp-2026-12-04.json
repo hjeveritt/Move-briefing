@@ -1,0 +1,29 @@
+{
+  "company": "BRUNSWICK CORP",
+  "ticker": "BC",
+  "cik": "0000014930",
+  "state": "IL",
+  "city": "Mettawa",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/14930/000001493026000141/bcorp-20261201.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/14930/000001493026000141/0000014930-26-000141-index.htm",
+  "accession": "0000014930-26-000141",
+  "section_file": "brunswick-corp-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "David M. Foulkes",
+      "role": "Chief Executive Officer",
+      "direction": "leaving",
+      "effective_date": "December 31, 2026",
+      "score": 7,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

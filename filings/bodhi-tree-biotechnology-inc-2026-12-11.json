@@ -1,0 +1,28 @@
+{
+  "company": "Bodhi Tree Biotechnology Inc",
+  "ticker": "BDTB",
+  "cik": "0002041531",
+  "state": "CA",
+  "city": "Danville",
+  "filing_date": "2026-12-11",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2041531/000182912626013366/bodhitreebio_8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/2041531/000182912626013366/0001829126-26-013366-index.htm",
+  "accession": "0001829126-26-013366",
+  "section_file": "bodhi-tree-biotechnology-inc-2026-12-11.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Jonathan Ginsberg",
+      "role": "unknown",
+      "direction": "leaving",
+      "effective_date": "December 15, 2026",
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

@@ -1,0 +1,30 @@
+{
+  "company": "CRH PUBLIC LTD CO",
+  "ticker": "CRH",
+  "cik": "0000849395",
+  "state": "L2",
+  "city": "Dublin 16",
+  "filing_date": "2026-12-10",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/d121621d8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/0001193125-26-492693-index.htm",
+  "accession": "0001193125-26-492693",
+  "section_file": "crh-public-ltd-co-2026-12-10.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Gillian L. Platt",
+      "role": "unknown",
+      "direction": "leaving",
+      "effective_date": "January 1, 2027",
+      "score": 6,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

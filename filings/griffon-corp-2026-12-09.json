@@ -1,0 +1,28 @@
+{
+  "company": "GRIFFON CORP",
+  "ticker": "GFF",
+  "cik": "0000050725",
+  "state": "NY",
+  "city": "New York",
+  "filing_date": "2026-12-09",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/50725/000162828026078187/gff-20261207.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/50725/000162828026078187/0001628280-26-078187-index.htm",
+  "accession": "0001628280-26-078187",
+  "section_file": "griffon-corp-2026-12-09.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "David B. Stith",
+      "role": "director",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 10,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

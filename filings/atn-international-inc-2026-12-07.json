@@ -1,0 +1,46 @@
+{
+  "company": "ATN International, Inc.",
+  "ticker": "ATNI",
+  "cik": "0000879585",
+  "state": "MA",
+  "city": "Beverly",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/879585/000162828026077693/atni-20261201.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/879585/000162828026077693/0001628280-26-077693-index.htm",
+  "accession": "0001628280-26-077693",
+  "section_file": "atn-international-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Mauricio Ramos",
+      "role": "director",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 8,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Michael J. Small",
+      "role": "director",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 8,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Bernard J. Bulkin",
+      "role": "unknown",
+      "direction": "leaving and/or joining",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

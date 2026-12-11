@@ -1,0 +1,28 @@
+{
+  "company": "X-Energy, Inc.",
+  "ticker": "XE",
+  "cik": "0002088896",
+  "state": "DE",
+  "city": "Wilmington",
+  "filing_date": "2026-12-09",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000012/xe-20261208.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000012/0002088896-26-000012-index.htm",
+  "accession": "0002088896-26-000012",
+  "section_file": "x-energy-inc-2026-12-09.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Carlos F. Aguilar",
+      "role": "Chief Operating Officer",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

@@ -1,0 +1,29 @@
+{
+  "company": "SEI INVESTMENTS CO",
+  "ticker": "SEIC",
+  "cik": "0000350894",
+  "state": "PA",
+  "city": "Oaks",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/350894/000035089426000061/seic-20261207.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/350894/000035089426000061/0000350894-26-000061-index.htm",
+  "accession": "0000350894-26-000061",
+  "section_file": "sei-investments-co-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Michael F. Lane",
+      "role": "unknown",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 5,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

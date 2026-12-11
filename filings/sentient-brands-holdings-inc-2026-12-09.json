@@ -1,0 +1,29 @@
+{
+  "company": "SENTIENT BRANDS HOLDINGS INC.",
+  "ticker": "SNBH",
+  "cik": "0001358633",
+  "state": "WY",
+  "city": "Sheridan",
+  "filing_date": "2026-12-09",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1358633/000149315226055930/form8-k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1358633/000149315226055930/0001493152-26-055930-index.htm",
+  "accession": "0001493152-26-055930",
+  "section_file": "sentient-brands-holdings-inc-2026-12-09.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "File No",
+      "role": "unknown",
+      "direction": "unclear",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

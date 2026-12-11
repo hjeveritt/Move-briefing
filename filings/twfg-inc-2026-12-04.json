@@ -1,0 +1,30 @@
+{
+  "company": "TWFG, Inc.",
+  "ticker": "TWFG",
+  "cik": "0002007596",
+  "state": "TX",
+  "city": "The Woodlands",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/2007596/000200759626000019/twfg-20261130.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/2007596/000200759626000019/0002007596-26-000019-index.htm",
+  "accession": "0002007596-26-000019",
+  "section_file": "twfg-inc-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Matthew Acosta",
+      "role": "Chief Financial Officer",
+      "direction": "joining",
+      "effective_date": "November 30, 2026",
+      "score": 11,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

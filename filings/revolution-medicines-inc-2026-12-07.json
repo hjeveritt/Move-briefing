@@ -1,0 +1,28 @@
+{
+  "company": "Revolution Medicines, Inc.",
+  "ticker": "RVMD",
+  "cik": "0001628171",
+  "state": "CA",
+  "city": "Redwood City",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526489708/d124160d8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526489708/0001193125-26-489708-index.htm",
+  "accession": "0001193125-26-489708",
+  "section_file": "revolution-medicines-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Jeffrey Cislini",
+      "role": "Senior Vice President, General Counsel",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

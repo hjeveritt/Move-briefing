@@ -1,0 +1,28 @@
+{
+  "company": "Victory Capital Holdings, Inc.",
+  "ticker": "VCTR",
+  "cik": "0001570827",
+  "state": "OH",
+  "city": "Brooklyn",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1570827/000119312526488454/vctr-20261201.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1570827/000119312526488454/0001193125-26-488454-index.htm",
+  "accession": "0001193125-26-488454",
+  "section_file": "victory-capital-holdings-inc-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Tom Sipp",
+      "role": "unknown",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

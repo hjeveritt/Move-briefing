@@ -1,0 +1,28 @@
+{
+  "company": "Nauticus Robotics, Inc.",
+  "ticker": "KITT",
+  "cik": "0001849820",
+  "state": "TX",
+  "city": "Webster",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000180/kitt-20261204.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000180/0001849820-26-000180-index.htm",
+  "accession": "0001849820-26-000180",
+  "section_file": "nauticus-robotics-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Michael A. Ferrier",
+      "role": "General Counsel",
+      "direction": "leaving",
+      "effective_date": "December 4, 2026",
+      "score": 2,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

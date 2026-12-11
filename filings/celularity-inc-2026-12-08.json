@@ -1,0 +1,36 @@
+{
+  "company": "Celularity Inc",
+  "ticker": "CELU",
+  "cik": "0001752828",
+  "state": "NJ",
+  "city": "Florham Park",
+  "filing_date": "2026-12-08",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226055903/form8-k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226055903/0001493152-26-055903-index.htm",
+  "accession": "0001493152-26-055903",
+  "section_file": "celularity-inc-2026-12-08.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Rhonda Rosen",
+      "role": "Chief Financial Officer",
+      "direction": "joining",
+      "effective_date": "December 20, 2026",
+      "score": 7,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "John M. Sprague",
+      "role": "Chief Financial Officer",
+      "direction": "leaving",
+      "effective_date": "December 20, 2026",
+      "score": 5,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

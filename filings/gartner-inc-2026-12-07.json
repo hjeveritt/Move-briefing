@@ -1,0 +1,28 @@
+{
+  "company": "GARTNER INC",
+  "ticker": "IT",
+  "cik": "0000749251",
+  "state": "CT",
+  "city": "Stamford",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/749251/000119312526489706/d541767d8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/749251/000119312526489706/0001193125-26-489706-index.htm",
+  "accession": "0001193125-26-489706",
+  "section_file": "gartner-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Scott Hensel",
+      "role": "unknown",
+      "direction": "leaving",
+      "effective_date": "December 31, 2026",
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

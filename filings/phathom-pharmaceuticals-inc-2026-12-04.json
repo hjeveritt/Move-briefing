@@ -1,0 +1,28 @@
+{
+  "company": "Phathom Pharmaceuticals, Inc.",
+  "ticker": "PHAT",
+  "cik": "0001783183",
+  "state": "NJ",
+  "city": "Florham Park",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526488369/d175603d8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526488369/0001193125-26-488369-index.htm",
+  "accession": "0001193125-26-488369",
+  "section_file": "phathom-pharmaceuticals-inc-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Sanjeev Narula",
+      "role": "Chief Financial and Business Officer",
+      "direction": "joining",
+      "effective_date": "December 4, 2026",
+      "score": 8,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

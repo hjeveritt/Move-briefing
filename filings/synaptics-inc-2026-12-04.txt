@@ -1,0 +1,20 @@
+SYNAPTICS Inc (SYNA) - 8-K filed 2026-12-04
+Source: https://www.sec.gov/Archives/edgar/data/817720/000081772026000116/syna-20261130.htm
+
+ITEM 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.
+
+As previously announced, on October 1, 2026, Synaptics Incorporated, (the “Company,” “we” or “us”) entered into an Amended and Restated Agreement and Plan of Merger (the “Merger Agreement”) with ON Semiconductor Corporation, a Delaware corporation (“onsemi”), and Sonic Acquisition Corp., a Delaware corporation and wholly-owned subsidiary of onsemi (“Merger Sub”), pursuant to which and subject to the satisfaction or waiver of the conditions set forth therein, Merger Sub will merge with and into the Company (the “Merger”), with the Company surviving as a wholly-owned subsidiary of onsemi.
+
+To mitigate the potential impact of Sections 280G and 4999 of the Internal Revenue Code of 1986, as amended (the “Code”), on the Company and certain of its employees (including certain of the Company's active named executive officers (“NEOs”)), on November 30, 2026 and December 2, 2026, the Compensation Committee of the Company's Board of Directors, with the advice of the Company's Section 280G consultant, approved the acceleration of vesting and settlement of certain outstanding equity awards that were granted prior to the date of the Merger Agreement (including the acceleration of vesting and settlement of certain restricted stock unit awards (“RSU Awards”) granted to the NEOs listed below), and the Company and each such employee entered into an Acceleration and Clawback Agreement to implement such actions (the “Acceleration and Clawback Agreements”).
+
+Specifically, the Compensation Committee approved for each NEO identified below the following accelerated vesting and settlement:
+
+· For Rahul Patel: 80,321 shares subject to RSU Awards.
+
+· For Lisa Bodensteiner: 33,281 shares subject to RSU Awards.
+
+· For Vikram Gupta: 15,267 shares subject to RSU Awards.
+
+The Acceleration and Clawback Agreements provide that the NEO’s accelerated payments are subject to repayment to the Company if the NEO’s employment terminates prior to the date on which the applicable equity award would have vested, under circumstances in which the equity award would have been forfeited had it not been vested or paid early, in all cases subject to the terms of the NEO’s applicable change in control severance agreement. In such event, the NEO is required to repay the fair market value of the shares received in respect of the awards that would have been forfeited, determined as of the time of original receipt, on an after-tax basis. The repayment provisions cease to apply upon the NEO’s death.
+
+The description of the Acceleration and Clawback Agreements is qualified in its entirety by reference to the full text of the form of Acceleration and Clawback Agreement, a copy of which is filed as Exhibit 10.1 herewith and is incorporated by reference herein.

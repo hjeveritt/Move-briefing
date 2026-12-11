@@ -1,0 +1,29 @@
+{
+  "company": "TripAdvisor, Inc.",
+  "ticker": "TRIP",
+  "cik": "0001526520",
+  "state": "MA",
+  "city": "Needham",
+  "filing_date": "2026-12-04",
+  "form": "8-K/A",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1526520/000119312526488323/trip-20261103.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1526520/000119312526488323/0001193125-26-488323-index.htm",
+  "accession": "0001193125-26-488323",
+  "section_file": "tripadvisor-inc-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Kristen Dalton",
+      "role": "Chief Financial Officer",
+      "direction": "joining",
+      "effective_date": "January 1, 2027",
+      "score": 8,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

@@ -1,0 +1,38 @@
+{
+  "company": "GENUINE PARTS CO",
+  "ticker": "GPC",
+  "cik": "0000040987",
+  "state": "GA",
+  "city": "Atlanta",
+  "filing_date": "2026-12-08",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/40987/000119312526490278/d202486d8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/40987/000119312526490278/0001193125-26-490278-index.htm",
+  "accession": "0001193125-26-490278",
+  "section_file": "genuine-parts-co-2026-12-08.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Teri McClure",
+      "role": "director",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 6,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "John Venhuizen",
+      "role": "director",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 6,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

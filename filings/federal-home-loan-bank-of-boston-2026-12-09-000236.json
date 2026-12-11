@@ -1,0 +1,37 @@
+{
+  "company": "Federal Home Loan Bank of Boston",
+  "ticker": "",
+  "cik": "0001331463",
+  "state": "MA",
+  "city": "Boston",
+  "filing_date": "2026-12-09",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000236/fhlbbost-20261204.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000236/0001331463-26-000236-index.htm",
+  "accession": "0001331463-26-000236",
+  "section_file": "federal-home-loan-bank-of-boston-2026-12-09-000236.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Eric L. Chatman",
+      "role": "President and Chief Executive Officer",
+      "direction": "joining",
+      "effective_date": "January 1, 2027",
+      "score": 13,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Timothy J. Barrett",
+      "role": "President and Chief Executive Officer",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

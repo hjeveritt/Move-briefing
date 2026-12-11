@@ -1,0 +1,28 @@
+{
+  "company": "LiveOne, Inc.",
+  "ticker": "LVO",
+  "cik": "0001491419",
+  "state": "CA",
+  "city": "Beverly Hills",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026127328/ea0314661-8k_liveone.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026127328/0001213900-26-127328-index.htm",
+  "accession": "0001213900-26-127328",
+  "section_file": "liveone-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Jay Krigsman",
+      "role": "director",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 5,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

@@ -1,0 +1,30 @@
+{
+  "company": "BlossomHill Therapeutics, Inc.",
+  "ticker": "BLSM",
+  "cik": "0001839970",
+  "state": "CA",
+  "city": "San Diego",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526488908/d181717d8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526488908/0001193125-26-488908-index.htm",
+  "accession": "0001193125-26-488908",
+  "section_file": "blossomhill-therapeutics-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Geoff Oxnard",
+      "role": "Chief Medical Officer",
+      "direction": "leaving",
+      "effective_date": "January 6, 2027",
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

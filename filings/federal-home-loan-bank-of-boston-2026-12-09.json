@@ -1,0 +1,28 @@
+{
+  "company": "Federal Home Loan Bank of Boston",
+  "ticker": "",
+  "cik": "0001331463",
+  "state": "MA",
+  "city": "Boston",
+  "filing_date": "2026-12-09",
+  "form": "8-K/A",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000239/fhlbbost-20260504.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000239/0001331463-26-000239-index.htm",
+  "accession": "0001331463-26-000239",
+  "section_file": "federal-home-loan-bank-of-boston-2026-12-09.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Timothy J. Barrett",
+      "role": "President and Chief Executive Officer",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

@@ -1,0 +1,36 @@
+{
+  "company": "zSpace, Inc.",
+  "ticker": "ZSPC",
+  "cik": "0001637147",
+  "state": "CA",
+  "city": "San Jose",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1637147/000110465926134842/tm2631237d1_8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1637147/000110465926134842/0001104659-26-134842-index.htm",
+  "accession": "0001104659-26-134842",
+  "section_file": "zspace-inc-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Jane Swift",
+      "role": "director",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 3,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Joanna Morris",
+      "role": "director",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

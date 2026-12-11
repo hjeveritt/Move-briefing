@@ -1,0 +1,28 @@
+{
+  "company": "Lineage Cell Therapeutics, Inc.",
+  "ticker": "LCTX",
+  "cik": "0000876343",
+  "state": "CA",
+  "city": "Carlsbad",
+  "filing_date": "2026-12-10",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/876343/000119312526493345/lctx-20261204.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/876343/000119312526493345/0001193125-26-493345-index.htm",
+  "accession": "0001193125-26-493345",
+  "section_file": "lineage-cell-therapeutics-inc-2026-12-10.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "George A. Samuel III",
+      "role": "General Counsel",
+      "direction": "leaving",
+      "effective_date": "December 15, 2026",
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

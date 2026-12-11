@@ -1,0 +1,46 @@
+{
+  "company": "Maison Solutions Inc.",
+  "ticker": "MSS",
+  "cik": "0001892292",
+  "state": "CA",
+  "city": "Monterey Park",
+  "filing_date": "2026-12-10",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "5.03",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026128385/ea0314096-8k_maison.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026128385/0001213900-26-128385-index.htm",
+  "accession": "0001213900-26-128385",
+  "section_file": "maison-solutions-inc-2026-12-10.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Man Kiu Chan",
+      "role": "Chief Financial Officer",
+      "direction": "joining",
+      "effective_date": "December 9, 2026",
+      "score": 15,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Xingwei Zhuang",
+      "role": "Chief Executive Officer",
+      "direction": "joining",
+      "effective_date": "December 9, 2026",
+      "score": 13,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Alexandria Lopez",
+      "role": "Chief Financial Officer",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

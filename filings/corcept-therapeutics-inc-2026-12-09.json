@@ -1,0 +1,38 @@
+{
+  "company": "CORCEPT THERAPEUTICS INC",
+  "ticker": "CORT",
+  "cik": "0001088856",
+  "state": "CA",
+  "city": "Redwood City",
+  "filing_date": "2026-12-09",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526492071/d156863d8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526492071/0001193125-26-492071-index.htm",
+  "accession": "0001193125-26-492071",
+  "section_file": "corcept-therapeutics-inc-2026-12-09.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Joshua M. Murray",
+      "role": "Chief Financial Officer",
+      "direction": "joining",
+      "effective_date": "December 14, 2026",
+      "score": 27,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Atabak Mokari",
+      "role": "Chief Financial Officer",
+      "direction": "leaving and/or joining",
+      "effective_date": null,
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

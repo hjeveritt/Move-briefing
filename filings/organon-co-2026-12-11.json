@@ -1,0 +1,52 @@
+{
+  "company": "Organon & Co.",
+  "ticker": "OGN",
+  "cik": "0001821825",
+  "state": "NJ",
+  "city": "Jersey City",
+  "filing_date": "2026-12-11",
+  "form": "8-K",
+  "items": [
+    "1.02",
+    "2.01",
+    "3.01",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1821825/000119312526493929/d269449d8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1821825/000119312526493929/0001193125-26-493929-index.htm",
+  "accession": "0001193125-26-493929",
+  "section_file": "organon-co-2026-12-11.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Richard Ascroft",
+      "role": "director",
+      "direction": "unclear",
+      "effective_date": null,
+      "score": 2,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Aalok Shanghvi",
+      "role": "director",
+      "direction": "unclear",
+      "effective_date": null,
+      "score": 2,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Erik Zwicker",
+      "role": "director",
+      "direction": "unclear",
+      "effective_date": null,
+      "score": 2,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

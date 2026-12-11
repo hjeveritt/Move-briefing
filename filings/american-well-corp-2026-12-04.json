@@ -1,0 +1,36 @@
+{
+  "company": "American Well Corp",
+  "ticker": "AMWL",
+  "cik": "0001393584",
+  "state": "MA",
+  "city": "Boston",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1393584/000119312526488537/amwl-20261202.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1393584/000119312526488537/0001193125-26-488537-index.htm",
+  "accession": "0001193125-26-488537",
+  "section_file": "american-well-corp-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Mark Hirschhorn",
+      "role": "Chief Financial Officer",
+      "direction": "unclear",
+      "effective_date": null,
+      "score": 2,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Phyllis Gotlib",
+      "role": "Chief Financial Officer",
+      "direction": "unclear",
+      "effective_date": null,
+      "score": 2,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

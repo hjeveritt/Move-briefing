@@ -1,0 +1,28 @@
+{
+  "company": "NewHydrogen, Inc.",
+  "ticker": "NEWH",
+  "cik": "0001371128",
+  "state": "CA",
+  "city": "Santa Clarita",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226055682/form8-k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226055682/0001493152-26-055682-index.htm",
+  "accession": "0001493152-26-055682",
+  "section_file": "newhydrogen-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Tim Young",
+      "role": "director",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 12,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

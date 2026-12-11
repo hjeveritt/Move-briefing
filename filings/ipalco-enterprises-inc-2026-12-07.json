@@ -1,0 +1,28 @@
+{
+  "company": "IPALCO ENTERPRISES, INC.",
+  "ticker": "",
+  "cik": "0000728391",
+  "state": "IN",
+  "city": "Indianapolis",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/728391/000072839126000055/cik0000728391-20261201.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/728391/000072839126000055/0000728391-26-000055-index.htm",
+  "accession": "0000728391-26-000055",
+  "section_file": "ipalco-enterprises-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Brandi Davis-Handy",
+      "role": "President",
+      "direction": "leaving",
+      "effective_date": "December 31, 2026",
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

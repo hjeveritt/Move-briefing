@@ -1,0 +1,103 @@
+Pineapple Financial Inc. (PTIV) - 8-K filed 2026-12-07
+Source: https://www.sec.gov/Archives/edgar/data/1938109/000149315226055518/form8-k.htm
+
+Item
+5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of
+Certain Officers.
+
+Resignation
+of Chief Executive Officer and Director
+
+On
+December 1, 2026, the Board of Directors (the “Board”) of Pineapple Financial Inc. (the “Company”) first received
+actual notice of a resignation letter from Shubha Dasgupta dated November 25, 2026 (the “Dasgupta Resignation Letter”), pursuant
+to which Mr. Dasgupta resigned as Chief Executive Officer and director of the Company, effective immediately. At the time of his resignation,
+Mr. Dasgupta did not serve on any committees of the Board.
+
+The
+Company disputes that Good Reason (as defined in Mr. Dasgupta’s employment agreement) exists and disputes the other assertions
+contained in the Dasgupta Resignation Letter. In the Dasgupta Resignation Letter, Mr. Dasgupta asserts that he is entitled to the rights
+and payments due upon a resignation for Good Reason under his employment agreement, including severance and related payments and benefits
+under Section 6(c) thereof, and designates 1001645617 Ontario Inc. to receive the assets comprising the Company’s mortgage business
+pursuant to such employment agreement. The Company disputes these claims. A copy of the Dasgupta Resignation Letter is attached as Exhibit
+17.1 to this Current Report on Form 8-K and is incorporated herein by this reference.
+
+The
+Company has provided Mr. Dasgupta with a copy of the disclosures in this Current Report on Form 8-K and the opportunity to furnish the
+Company with a letter addressed to the Company stating whether he agrees with the statements made by the Company in response to this
+Item 5.02 and, if not, stating the respects in which he does not agree. Upon the receipt of any such letter from Mr. Dasgupta, the Company
+will file any such letter as an exhibit to an amendment to this Current Report on Form 8-K no later than two business days after it is
+received.
+
+Resignation
+of President and Chief Operating Officer
+
+On
+December 1, 2026, the Board also first received actual notice of a resignation letter from Kendall Marin dated November 25, 2026 (the
+“Marin Resignation Letter” and, together with the Dasgupta Resignation Letter, the “Resignation Letters”), pursuant
+to which Mr. Marin resigned as President and Chief Operating Officer of the Company, effective immediately. At the time of his resignation,
+Mr. Marin did not serve on any committees of the Board. In accordance with the terms of Mr. Marin’s employment agreement, which
+provides for his deemed resignation from all directorships upon termination of employment, Mr. Marin was deemed to have resigned from
+the Board concurrent with his resignation as an officer, which was subsequently acknowledged by the Board.
+
+The
+Company disputes that Good Reason (as defined in Mr. Marin’s employment agreement) exists and disputes the other assertions contained
+in the Marin Resignation Letter. In the Marin Resignation Letter, Mr. Marin asserts that he is entitled to the rights and payments due
+upon a resignation for Good Reason under his employment agreement, including severance and related payments and benefits under Section
+6(c) thereof, and designates 1001645617 Ontario Inc. to receive the assets comprising the Company’s mortgage business pursuant
+to such employment agreement. The Company disputes these claims. A copy of the Marin Resignation Letter is attached as Exhibit 17.2 to
+this Current Report on Form 8-K and is incorporated herein by this reference.
+
+The
+Company has provided Mr. Marin with a copy of the disclosures in this Current Report on Form 8-K and the opportunity to furnish the Company
+with a letter addressed to the Company stating whether he agrees with the statements made by the Company in response to this Item 5.02
+and, if not, stating the respects in which he does not agree. Upon the receipt of any such letter from Mr. Marin, the Company will file
+any such letter as an exhibit to an amendment to this Current Report on Form 8-K no later than two business days after it is received.
+
+Executive
+Employment Agreements
+
+Each
+of Mr. Dasgupta and Mr. Marin is party to an employment agreement with the Company effective February 5, 2026 (the “Executive Employment
+Agreements”), copies of which were filed as Exhibits 10.1 and 10.2, respectively, to the Company’s Current Report on Form
+8-K filed on February 10, 2026 and are incorporated herein by reference. Each Executive Employment Agreement provides for an annual base
+salary of $280,000 and a term expiring on the third anniversary of its effective date. Under Section 6(c) of each Executive Employment
+Agreement, if the executive gives notice of resignation for Good Reason within six months after the occurrence of Good Reason, the Company
+is required to pay the executive, among other things, the greater of six months of base salary in lieu of notice and the minimum statutory
+termination and severance pay required under the Employment Standards Act, 2000 (Ontario), and to continue certain benefits for six months,
+with any amounts in excess of the statutory minimums contingent on the executive’s delivery of a release of claims. Section 6(j)
+of each Executive Employment Agreement purports to require the Company, upon termination of the executive’s employment for any
+reason, to transfer to the executive, or an entity designated by the executive, all of the assets comprising the Company’s mortgage
+brokerage and technology solutions business (the “Mortgage Business”). The Company disputes the validity and enforceability
+of these provisions and any entitlement of Mr. Dasgupta or Mr. Marin or their designated entity to a transfer of the Mortgage Business.
+In each of the Resignation Letters, the executive designated 1001645617 Ontario Inc. as the recipient of such assets. Other than the
+general assertions of Good Reason set forth in the Resignation Letters, neither executive has provided the Company with any specific
+facts or circumstances supporting his resignation. Any transfer of the Mortgage Business is subject to the Special Committee framework
+described under Item 8.01 below.
+
+Appointment
+of Interim Chief Executive Officer
+
+On
+December 5, 2026, the Board appointed Usman Maher, the Company’s Chief Financial Officer and Chief Strategy Officer, as Interim
+Chief Executive Officer of the Company, effective immediately, in addition to his continuing roles. Mr. Maher serves at the pleasure
+of, and reports directly to, the full Board of Directors and has been designated the Company’s principal executive officer for
+purposes of applicable securities laws. Mr. Maher’s age, business experience and employment agreement were previously disclosed
+in the Company’s Current Report on Form 8-K filed on October 15, 2026, which disclosure is incorporated herein by reference. There
+is no arrangement or understanding between Mr. Maher and any other person pursuant to which he was selected as an officer, there is no
+family relationship between Mr. Maher and any director or executive officer of the Company, and there is no transaction in which Mr.
+Maher has an interest requiring disclosure under Item 404(a) of Regulation S-K. Mr. Maher’s compensation arrangements were not
+changed in connection with the appointment.
+
+Management
+Committee of the Board
+
+On
+December 5, 2026, by written resolutions, the Board established an interim, special-purpose Management Committee of the Board (the “Management
+Committee”), consisting of directors Drew Green (Chairman of the Board) and Anthony Georgiades, to direct the day-to-day stabilization
+of the Company and the implementation of the Board’s resolutions, reporting to the full Board. All officers of the Company continue
+to report to the Board, with day-to-day coordination through the Management Committee, and each director retains direct access to the
+Company’s officers, books and records. The Board also reinforced its dual-authorization requirements for payments and transfers
+of Company funds, together with additional controls over the Company’s digital-asset accounts under its existing Treasury Reserve
+Policy. The Management Committee serves at the pleasure of the Board and may be modified or dissolved by the Board at any time. No additional
+compensation is payable to its members.

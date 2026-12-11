@@ -1,0 +1,30 @@
+{
+  "company": "Vulcan Materials CO",
+  "ticker": "VMC",
+  "cik": "0001396009",
+  "state": "AL",
+  "city": "Birmingham",
+  "filing_date": "2026-12-11",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1396009/000114036126047758/ef20087473_8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1396009/000114036126047758/0001140361-26-047758-index.htm",
+  "accession": "0001140361-26-047758",
+  "section_file": "vulcan-materials-co-2026-12-11.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Thomas Hill",
+      "role": "Chairman",
+      "direction": "leaving",
+      "effective_date": "December 31, 2026",
+      "score": 5,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

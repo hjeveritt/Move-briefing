@@ -1,0 +1,38 @@
+{
+  "company": "Blaize Holdings, Inc.",
+  "ticker": "BZAI",
+  "cik": "0001871638",
+  "state": "CA",
+  "city": "San Jose",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000097/blz-20261201.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000097/0001871638-26-000097-index.htm",
+  "accession": "0001871638-26-000097",
+  "section_file": "blaize-holdings-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Martin Costas",
+      "role": "Chief Executive Officer",
+      "direction": "joining",
+      "effective_date": "December 1, 2026",
+      "score": 18,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Dinakar Munagala",
+      "role": "Chief Executive Officer",
+      "direction": "leaving and/or joining",
+      "effective_date": "December 3, 2026",
+      "score": 5,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

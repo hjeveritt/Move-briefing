@@ -1,0 +1,25 @@
+VIVIC CORP. (VIVC) - 8-K filed 2026-12-08
+Source: https://www.sec.gov/Archives/edgar/data/1703073/000149315226055735/form8-k.htm
+
+Item
+5.02
+Departure
+of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.
+
+On
+December 4, 2026, Vivic Corp., a Nevada corporation (the “Company”), entered into that certain Amendment to Employment Agreement
+(the “Amendment”) with Chen-Hon Chuang, the Company’s Chief Executive Officer and Chief Financial Officer, which amended
+the original employment agreement dated October 17, 2025, between the parties (the “Original Employment Agreement”). Pursuant
+to the Amendment, the parties acknowledged that the initial fixed term of the Original Employment Agreement expired on October 16, 2026.
+The parties further agreed that Mr. Chen-Hon Chuang’s employment will continue on an at-will basis without agreeing to a specified
+term of employment. For services rendered by Chen-Hon Chuang from October 17, 2026 through October 16, 2027 (the “Compensation
+Period”), Chen-Hon Chuang will be eligible to earn up to 50,000 Restricted Stock Units (“RSUs”), subject to Chen-Hon
+Chuang’s continued service during the Compensation Period. The RSUs shall be earned in monthly installments of 4,166 for each of
+the first eleven months and 4,174 for the final month. The Board approved the related RSU Award Agreement and used a reference valuation
+of $0.02 per RSU, based on the reported common stock price on October 16, 2026, the trading day immediately preceding the Compensation
+Period, for an aggregate reference value of $1,000. This reference valuation is not a purchase price or a determination of grant-date
+fair value for financial reporting.
+
+The
+foregoing description is qualified in its entirety by the terms of the Amendment and the RSU Award Agreement, attached hereto and incorporated
+herein as Exhibits 10.1 and 10.2, respectively.

@@ -1,0 +1,29 @@
+{
+  "company": "ARBOR REALTY TRUST INC",
+  "ticker": "ABR",
+  "cik": "0001253986",
+  "state": "NY",
+  "city": "Uniondale",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1253986/000125398626000069/abr-20261204.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1253986/000125398626000069/0001253986-26-000069-index.htm",
+  "accession": "0001253986-26-000069",
+  "section_file": "arbor-realty-trust-inc-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Melvin F. Lazar",
+      "role": "director",
+      "direction": "leaving",
+      "effective_date": "December 31, 2026",
+      "score": 6,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

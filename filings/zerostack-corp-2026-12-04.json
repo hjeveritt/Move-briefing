@@ -1,0 +1,32 @@
+{
+  "company": "ZeroStack Corp.",
+  "ticker": "ZSTK",
+  "cik": "0001790169",
+  "state": "TX",
+  "city": "Dallas",
+  "filing_date": "2026-12-04",
+  "form": "8-K/A",
+  "items": [
+    "1.01",
+    "2.01",
+    "3.02",
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326006395/form8ka.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326006395/0001062993-26-006395-index.htm",
+  "accession": "0001062993-26-006395",
+  "section_file": "zerostack-corp-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Rudy Rong",
+      "role": "President",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 21,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

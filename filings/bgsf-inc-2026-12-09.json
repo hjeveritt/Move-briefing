@@ -1,0 +1,21 @@
+{
+  "company": "BGSF, INC.",
+  "ticker": "BGSF",
+  "cik": "0001474903",
+  "state": "TX",
+  "city": "Dallas",
+  "filing_date": "2026-12-09",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1474903/000147490326000107/bgsf-20261209.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1474903/000147490326000107/0001474903-26-000107-index.htm",
+  "accession": "0001474903-26-000107",
+  "section_file": "bgsf-inc-2026-12-09.txt",
+  "section_found": true,
+  "people": [],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

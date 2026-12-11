@@ -1,0 +1,28 @@
+{
+  "company": "PAR TECHNOLOGY CORP",
+  "ticker": "PAR",
+  "cik": "0000708821",
+  "state": "NY",
+  "city": "New Hartford",
+  "filing_date": "2026-12-08",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/708821/000070882126000119/par-20261204.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/708821/000070882126000119/0000708821-26-000119-index.htm",
+  "accession": "0000708821-26-000119",
+  "section_file": "par-technology-corp-2026-12-08.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Cathy A. King",
+      "role": "Chief Legal Officer",
+      "direction": "leaving",
+      "effective_date": "December 14, 2026",
+      "score": 6,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

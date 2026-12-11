@@ -1,0 +1,46 @@
+{
+  "company": "Electromed, Inc.",
+  "ticker": "ELMD",
+  "cik": "0001488917",
+  "state": "MN",
+  "city": "New Prague",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1488917/000143774926038981/elmd20261204_8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1488917/000143774926038981/0001437749-26-038981-index.htm",
+  "accession": "0001437749-26-038981",
+  "section_file": "electromed-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Steffen Hovard",
+      "role": "President and Chief Executive Officer",
+      "direction": "joining",
+      "effective_date": "January 1, 2027",
+      "score": 13,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "James L. Cunniff",
+      "role": "President and Chief Executive Officer",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Bradley M. Nagel",
+      "role": "Chief Financial Officer",
+      "direction": "unclear",
+      "effective_date": "January 1, 2027",
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

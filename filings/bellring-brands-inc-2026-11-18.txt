@@ -1,0 +1,62 @@
+BELLRING BRANDS, INC. (BRBR) - 8-K filed 2026-11-18
+Source: https://www.sec.gov/Archives/edgar/data/1772016/000162828026074645/brbr-20261118.htm
+
+Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.
+
+Departure of Chief Financial Officer
+
+On November 18, 2026, the Company announced that Paul A. Rode will step down from his role as the Company’s Chief Financial Officer, effective as of December 1, 2026 (the Effective Date"), and depart the Company effective as of February 28, 2027.
+
+Mr. Rode will receive benefits he is entitled to in connection with a termination of employment without “cause” under the BellRing Brands, Inc. 2019 Long-Term Incentive Plan (the “LTIP”) and underlying award agreements thereunder and the Company’s Severance and Change in Control Agreement with Mr. Rode (the “Rode Severance Agreement”).
+
+The terms of the LTIP and Rode Severance Agreement, and the payments and benefits Mr. Rode is entitled to receive thereunder, are described in the Company’s Definitive Proxy Statement filed with the Securities and Exchange Commission on December 16, 2025.
+
+The departure of Mr. Rode did not result from any disagreement with the Company on any matter relating to its operations, policies or practices.
+
+Appointment of Successor Chief Financial Officer
+
+On November 18, 2026, the Company announced that, following a comprehensive external search process, the Corporate Governance and Compensation Committee of the Company’s Board of Directors (the “Committee”) has appointed Travis E. Leonard as the Company’s Chief Financial Officer, effective as of the Effective Date, succeeding Mr. Rode.
+
+Mr. Leonard, 53, most recently served as Chief Financial Officer of Lockton, Inc., a privately held insurance brokerage and risk management firm, from July 2024 to August 2026. Prior to Lockton, he served as Chief Financial Officer of Hostess Brands, Inc. from May 2022 until its acquisition by J.M Smucker Company in November 2023. Prior to Hostess, Mr. Leonard served as Chief Financial Officer of the Medical Segment at Cardinal Health, Inc. for one year and held other senior finance leadership roles at Cardinal Health for three years. Earlier in his career, he held a range of finance leadership positions at Cargill and Kraft Foods and began his career at Arthur Andersen LLP as a finance and economic consultant. Mr. Leonard holds a Bachelor of Science in Finance from the University of
+
+Illinois Urbana-Champaign and a Master of Business Administration from the Kellogg School of Management at Northwestern University
+
+Mr. Leonard will receive an annual base salary of $580,000 and will be eligible to earn an annual cash bonus with a target opportunity equal to 75% of his annual base salary, pro-rated for the 2027 fiscal year, with actual payout ranging from 0% to 150% of target based on the Company’s performance against Board-approved performance metrics and subject to the terms of the Company’s Senior Management Bonus Program. Mr. Leonard will be reimbursed for reasonable business expenses incurred, including air travel expenses incurred for travel between his home and the Company’s office, in accordance with Company policy.
+
+In addition, on or as soon as reasonably practicable following the Effective Date, Mr. Leonard will receive an equity award under the LTIP with a grant date fair value equal to $985,000, 20% of which will be comprised of restricted stock units (“RSUs”) and 80% of which will be comprised of performance-based RSUs (“PRSUs”). The RSUs granted to Mr. Leonard will vest in three substantially equal annual installments beginning on the first anniversary of the grant date, subject to continued employment through each applicable vesting date. The PRSUs will be subject to a three-year performance period and will vest at the end of the performance period based on the total shareholder return of the Company’s Common Stock during such performance period compared to the total shareholder return of the common stock of companies included in an industry peer group.
+
+The material terms of the RSU and PRSU award agreements are substantially consistent with the forms of RSU and PRSU award agreements previously filed by the Company as exhibits to its Form 10-Q for the quarterly period ended March 31, 2022, and incorporated by reference herein, which description is qualified in its entirety by reference to such form agreements.
+
+Severance and Change in Control Agreement
+
+On November 17, 2026, the Committee approved the Company’s entry into a Severance and Change in Control Agreement (the “Leonard Severance Agreement”) with Mr. Leonard. Pursuant to the Leonard Severance Agreement, Mr. Leonard will be entitled to receive severance benefits in the event of a termination without “cause” or resignation for “good reason” (each as defined in the Leonard Severance Agreement), as follows:
+
+1.Termination without Cause or resignation for Good Reason – non-Change in Control (as defined in the LTIP):
+
+a.1.0 times the sum of base salary plus target annual bonus, paid in installments over 12 months (“CEO Standard Cash Severance”); and
+
+b.Monthly COBRA premiums for continued healthcare for Mr. Leonard and his eligible dependents until the earliest of (i) 12 months following termination, (ii) the date he is eligible for coverage under a subsequent employer’s plan and (iii) the date he or his dependents cease to be eligible for COBRA.
+
+2.Termination without Cause or resignation for Good Reason – 6 months prior to or 24 months following a Change in Control:
+
+a.2.0 times the sum of base salary plus target annual bonus, paid in a lump sum; provided that the portion equal to the CEO Standard Cash Severance will continue to be paid in installments if required by Section 409A of the Internal Revenue Code of 1986 (the “Code”); and
+
+b.Monthly COBRA premiums for continued healthcare for Mr. Leonard and his eligible dependents until the earliest of (i) 24 months following termination, (ii) the date he is eligible for coverage under a subsequent employer’s plan and (iii) the date he or his dependents cease to be eligible for COBRA.
+
+As a condition to receiving severance, Mr. Leonard must execute, deliver and not revoke a general release of claims in favor of the Company and its affiliates. In addition, Mr. Leonard is subject to non-competition and employee and customer non-solicitation covenants that last during employment and for 12 months thereafter. Mr. Leonard is also subject to standard confidentiality and intellectual property assignment provisions.
+
+The material terms of the Leonard Severance Agreement are substantially consistent with the form of Severance and Change in Control agreement previously filed by the Company as an exhibit to its Form 10-Q for the quarterly period ended March 31, 2022, and incorporated by reference herein, which description is qualified in its entirety by reference to such form agreement.
+
+Transaction Bonus Agreement
+
+On November 17, 2026, the Committee approved the Company’s entry into a transaction bonus agreement (the “Bonus Agreement”) with Mr. Leonard. Pursuant to the Bonus Agreement, upon the occurrence of a “change in control” (as defined in the LTIP), Mr. Leonard will be entitled to receive a cash payment equal to 100% of his annual salary (the “Transaction Bonus”).
+
+The Transaction Bonus will be paid in a lump sum upon or within 30 days following the change in control, subject to Mr. Leonard’s continued employment through the payment date. However, if Mr. Leonard’s employment is terminated without “cause” or he resigns for “good reason” (each as defined in the Leonard Severance Agreement), in either case, prior to the payment date but following the date the Company has entered into an agreement the consummation of which would result in a change in control, he will remain entitled to receive the Transaction Bonus upon or within 30 days following the change in control.
+
+The material terms of the Bonus Agreement are substantially consistent with the form of transaction bonus agreement previously filed by the Company as an exhibit to its Form 10-K for the fiscal year ended September 30, 2024, and incorporated by reference herein, which description is qualified in its entirety by reference to such form agreement.
+
+Gross-Up Agreement
+
+On November 17, 2026, the Committee approved the Company’s entry into a gross up agreement (the “Gross Up Agreement”) with Mr. Leonard. Pursuant to the Gross Up Agreement, if it is determined that Mr. Leonard would be subject to the excise tax imposed by Section 4999 of the Internal Revenue Code of 1986, as amended (the “Code”), as a result of any payment in the nature of compensation to or for his benefit, the Company will pay or cause to be paid to Mr. Leonard a gross-up payment. The gross-up payment will be in an amount sufficient to put Mr. Leonard in the same after-tax position as though the excise tax under Section 4999 of the Code did not apply.
+
+The material terms of the Gross Up Agreement are substantially consistent with the form of gross up agreement previously filed by the Company as an exhibit to its Form 10-K for the fiscal year ended September 30, 2024, and incorporated by reference herein, which description is qualified in its entirety by reference to such form agreement.

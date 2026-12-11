@@ -1,0 +1,28 @@
+{
+  "company": "GeneDx Holdings Corp.",
+  "ticker": "WGS",
+  "cik": "0001818331",
+  "state": "CT",
+  "city": "Stamford",
+  "filing_date": "2026-12-10",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026078396/wgs-20261209.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1818331/000162828026078396/0001628280-26-078396-index.htm",
+  "accession": "0001628280-26-078396",
+  "section_file": "genedx-holdings-corp-2026-12-10.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Bryan Dechairo",
+      "role": "unknown",
+      "direction": "leaving",
+      "effective_date": "January 23, 2027",
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

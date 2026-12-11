@@ -1,0 +1,38 @@
+{
+  "company": "CHS INC",
+  "ticker": "CHSCL",
+  "cik": "0000823277",
+  "state": "MN",
+  "city": "Inver Grove Heights",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/823277/000082327726000044/chscp-20261204.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/823277/000082327726000044/0000823277-26-000044-index.htm",
+  "accession": "0000823277-26-000044",
+  "section_file": "chs-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Jason Scrupps",
+      "role": "director",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 8,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Nate Schulte",
+      "role": "director",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 8,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

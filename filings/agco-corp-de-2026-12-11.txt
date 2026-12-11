@@ -1,0 +1,14 @@
+AGCO CORP /DE (AGCO) - 8-K filed 2026-12-11
+Source: https://www.sec.gov/Archives/edgar/data/880266/000088026626000083/agco-20261209.htm
+
+Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.
+
+On December 9, 2026, the Talent & Compensation Committee of the Board of Directors of AGCO Corporation (the "Company") adopted the AGCO Corporation Nonqualified Deferred Compensation Plan (the "Plan"), effective January 1, 2027. The Plan is an unfunded, nonqualified deferred compensation plan for a select group of management or highly compensated employees. Employees selected by the Company, including its named executive officers, are eligible to participate in the Plan.
+
+Under the Plan, participants may elect to defer up to 30% of their base salaries, up to 50% of their annual incentive bonuses, and up to 100% of their restricted stock units and performance stock units. The Plan does not provide for Company contributions.
+
+Deferred salary and annual incentive bonuses are adjusted for gains and losses based on the performance of deemed investments that participants choose from options made available by the plan administrator. Deferred restricted stock units and performance stock units may not be reallocated to other deemed investments, so that their investment performance remains tied to the returns of the Company’s stock.
+
+Accounts are paid on a specified date or following separation from service, as elected by participants. Payment will be made in a lump sum or in up to ten annual installments. Participants may also take a withdrawal for an unforeseeable emergency. A participant’s death or disability will accelerate payout. The Company may also elect to terminate the Plan and distribute accounts, including in connection with a change in control.
+
+The foregoing description does not purport to be complete and is qualified in its entirety by reference to the full text of the Plan, which is filed as Exhibit 10.1 to this Current Report on Form 8-K and incorporated herein by reference.

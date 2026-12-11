@@ -1,0 +1,30 @@
+{
+  "company": "Aspire-Lakewood Holdings, Inc.",
+  "ticker": "ASBP",
+  "cik": "0001847345",
+  "state": "FL",
+  "city": "Estero",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "1.01",
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226055685/form8-k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226055685/0001493152-26-055685-index.htm",
+  "accession": "0001493152-26-055685",
+  "section_file": "aspire-lakewood-holdings-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Karl Farnsworth",
+      "role": "Chief Financial Officer",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 16,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

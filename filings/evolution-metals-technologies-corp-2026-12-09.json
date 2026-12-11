@@ -1,0 +1,29 @@
+{
+  "company": "Evolution Metals & Technologies Corp.",
+  "ticker": "EMAT",
+  "cik": "0001866226",
+  "state": "FL",
+  "city": "Miami",
+  "filing_date": "2026-12-09",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026128085/ea0315015-8k_evolution.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026128085/0001213900-26-128085-index.htm",
+  "accession": "0001213900-26-128085",
+  "section_file": "evolution-metals-technologies-corp-2026-12-09.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Robin S. Bernstein",
+      "role": "unknown",
+      "direction": "unclear",
+      "effective_date": null,
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

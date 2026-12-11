@@ -1,0 +1,46 @@
+{
+  "company": "Investar Holding Corp",
+  "ticker": "ISTR",
+  "cik": "0001602658",
+  "state": "LA",
+  "city": "Baton Rouge",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1602658/000143774926038876/istr20261117_8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1602658/000143774926038876/0001437749-26-038876-index.htm",
+  "accession": "0001437749-26-038876",
+  "section_file": "investar-holding-corp-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Corey E. Moore",
+      "role": "Chief Financial Officer",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 10,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "John R. Campbell",
+      "role": "Chief Financial Officer",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 8,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Linda M. Crochet",
+      "role": "Chief Financial Officer",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 8,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

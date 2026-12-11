@@ -1,0 +1,29 @@
+{
+  "company": "COPT DEFENSE PROPERTIES",
+  "ticker": "CDP",
+  "cik": "0000860546",
+  "state": "MD",
+  "city": "Columbia",
+  "filing_date": "2026-12-10",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/860546/000086054626000055/cdp-20261209.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/860546/000086054626000055/0000860546-26-000055-index.htm",
+  "accession": "0000860546-26-000055",
+  "section_file": "copt-defense-properties-2026-12-10.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Mark E. Shaffer",
+      "role": "unknown",
+      "direction": "joining",
+      "effective_date": "January 1, 2027",
+      "score": 6,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

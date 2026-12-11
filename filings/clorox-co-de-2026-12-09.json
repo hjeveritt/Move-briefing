@@ -1,0 +1,28 @@
+{
+  "company": "CLOROX CO /DE/",
+  "ticker": "CLX",
+  "cik": "0000021076",
+  "state": "CA",
+  "city": "Oakland",
+  "filing_date": "2026-12-09",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/21076/000120677426000630/clx4727341-8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/21076/000120677426000630/0001206774-26-000630-index.htm",
+  "accession": "0001206774-26-000630",
+  "section_file": "clorox-co-de-2026-12-09.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Kirsten Marriner",
+      "role": "Executive Vice President and Chief Administrative Officer",
+      "direction": "leaving",
+      "effective_date": "May 31, 2027",
+      "score": 2,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

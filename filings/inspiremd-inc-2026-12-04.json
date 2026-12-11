@@ -1,0 +1,29 @@
+{
+  "company": "InspireMD, Inc.",
+  "ticker": "NSPR",
+  "cik": "0001433607",
+  "state": "FL",
+  "city": "Miami",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1433607/000149315226055401/form8-k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1433607/000149315226055401/0001493152-26-055401-index.htm",
+  "accession": "0001493152-26-055401",
+  "section_file": "inspiremd-inc-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Marvin Slosman",
+      "role": "director",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 24,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

@@ -1,0 +1,36 @@
+{
+  "company": "PodcastOne, Inc.",
+  "ticker": "PODC",
+  "cik": "0001940177",
+  "state": "CA",
+  "city": "Beverly Hills",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1940177/000121390026127330/ea0314662-8k_podcastone.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1940177/000121390026127330/0001213900-26-127330-index.htm",
+  "accession": "0001213900-26-127330",
+  "section_file": "podcastone-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Jon Merriman",
+      "role": "Chairman",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 8,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Jay Krigsman",
+      "role": "director",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 5,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

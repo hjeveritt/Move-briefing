@@ -1,0 +1,37 @@
+{
+  "company": "TripAdvisor, Inc.",
+  "ticker": "TRIP",
+  "cik": "0001526520",
+  "state": "MA",
+  "city": "Needham",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1526520/000119312526489916/trip-20261204.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1526520/000119312526489916/0001193125-26-489916-index.htm",
+  "accession": "0001193125-26-489916",
+  "section_file": "tripadvisor-inc-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Alex Dichter",
+      "role": "Chief Executive Officer",
+      "direction": "joining",
+      "effective_date": "January 4, 2027",
+      "score": 16,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Matt Goldberg",
+      "role": "Chief Executive Officer",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

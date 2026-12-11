@@ -1,0 +1,28 @@
+{
+  "company": "AVIS BUDGET GROUP, INC.",
+  "ticker": "CAR",
+  "cik": "0000723612",
+  "state": "NJ",
+  "city": "Parsippany",
+  "filing_date": "2026-12-10",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/723612/000095014226003247/eh260862362_8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/723612/000095014226003247/0000950142-26-003247-index.htm",
+  "accession": "0000950142-26-003247",
+  "section_file": "avis-budget-group-inc-2026-12-10.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Jagdeep Pahwa",
+      "role": "Chairman",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

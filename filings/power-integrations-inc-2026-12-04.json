@@ -1,0 +1,29 @@
+{
+  "company": "POWER INTEGRATIONS INC",
+  "ticker": "POWI",
+  "cik": "0000833640",
+  "state": "CA",
+  "city": "San Jose",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/833640/000083364026000158/powi-20261201.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/833640/000083364026000158/0000833640-26-000158-index.htm",
+  "accession": "0000833640-26-000158",
+  "section_file": "power-integrations-inc-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Jennifer A. Lloyd",
+      "role": "President and Chief Executive Officer",
+      "direction": "unclear",
+      "effective_date": null,
+      "score": 5,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

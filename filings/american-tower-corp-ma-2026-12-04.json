@@ -1,0 +1,30 @@
+{
+  "company": "AMERICAN TOWER CORP /MA/",
+  "ticker": "AMT",
+  "cik": "0001053507",
+  "state": "MA",
+  "city": "Boston",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "8.01",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/amt-20261203.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/0001053507-26-000175-index.htm",
+  "accession": "0001053507-26-000175",
+  "section_file": "american-tower-corp-ma-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Pamela D. A. Reeve",
+      "role": "Chairperson",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 3,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

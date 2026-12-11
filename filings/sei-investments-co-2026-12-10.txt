@@ -1,0 +1,77 @@
+SEI INVESTMENTS CO (SEIC) - 8-K filed 2026-12-10
+Source: https://www.sec.gov/Archives/edgar/data/350894/000092963826004666/a8k.htm
+
+Item 5.02.
+
+Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.
+
+On December 8, 2026, the Compensation and Human Capital Committee (the “Committee”) of the Board of Directors of SEI Investments Company (the
+“Company”), after receiving guidance from the Committee’s independent compensation consultant, approved the grant of special retention-focused equity awards (the “Retention Awards”) to six executive officers of the Company, including the Chief
+Executive Officer, Chief Financial and Chief Operating Officer and the two other named executive officers serving as of such date (collectively, the “NEOs”), as well as two other executive officers, consisting of (i) options to purchase shares of the
+Company’s common stock that have performance vesting requirements as well as minimum time-based vesting periods (the “Retention Options”) and (ii) restricted stock units (“RSUs”) with a time-based vesting period (the “Retention RSUs”). The Retention
+Awards are designed to provide short- and long-term incentives, retain key members of management and align the interests of the recipients with the Company’s shareholders. The amounts of the Retention Awards for each of the NEOs are as described
+below.
+
+Named Executive Officer
+
+Number of Shares Underlying
+
+Retention Options
+
+Number of
+
+Retention RSUs
+
+Ryan P. Hicke
+
+Chief Executive Officer
+
+363,820
+
+41,850
+
+Sean J. Denham
+
+Chief Financial and Chief Operating Officer
+
+109,410
+
+12,550
+
+Sanjay K. Sharma
+
+Executive Vice President — CEO of SEI International and Global Head of Private Banking
+
+97,020
+
+11,160
+
+Philip N. McCabe
+
+Executive Vice President — Head of Investment Managers
+
+97,020
+
+11,160
+
+The Retention Options will vest upon the later of (a) the second anniversary of the date of the grant, and (b) the date on which the Company achieves
+adjusted earnings per share (calculated as the quotient of (x) the Company’s calendar year income before income taxes (as set forth in the Company’s Annual Report on Form 10-K as filed with the Securities and Exchange Commission in the relevant year)
+(i) adjusted to not include any reduction for ASC 718 (Accounting for Share-Based Compensation related to stock options only), and (ii) further adjusted to exclude the product of (X) any amount of the Company’s consolidated income that is
+attributable to any consolidated entity in accordance with ASC 810 (Consolidation) that is a less than wholly-owned entity, multiplied by (Y) the percentage of non-controlling equity of any such entity that is a less than wholly-owned entity, divided
+by (y) the Company’s diluted shares then outstanding) that is equal to or greater than an amount that is 25% or more than the Company’s adjusted earnings per share (calculated in the same manner as in the previous clause (x)) as of the end of the
+year in which the grant was made.
+
+The Retention RSUs will vest in one installment on the third anniversary of the date of grant.
+
+The grant agreements for the Retention Awards set forth the treatment of the awards under the Company’s Executive Severance and Change of Control Plan
+(the “ESP”) in the event of a Retirement, as defined in the ESP, as follows:
+
+•
+
+the Retention Options will become covered under Section 2.01(d) of the ESP (the Retirement provisions) in equal installments on the first three anniversaries of the date of grant,
+but prior thereto would not be covered under such section, and
+
+•
+
+the Retention RSUs will vest pro-rata on the effective date of the Retirement, determined by using a fraction, the numerator of which shall be the number of months from December 8,
+2026 through the effective date of Retirement and the denominator of which shall be 36.

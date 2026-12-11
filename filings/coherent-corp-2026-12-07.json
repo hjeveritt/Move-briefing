@@ -1,0 +1,36 @@
+{
+  "company": "COHERENT CORP.",
+  "ticker": "COHR",
+  "cik": "0000820318",
+  "state": "PA",
+  "city": "Saxonburg",
+  "filing_date": "2026-12-07",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/0001193125-26-489658-index.htm",
+  "accession": "0001193125-26-489658",
+  "section_file": "coherent-corp-2026-12-07.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Sherri Luther",
+      "role": "Chief Financial Officer",
+      "direction": "joining",
+      "effective_date": "December 11, 2026",
+      "score": 8,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Ilaria Mocciaro",
+      "role": "Chief Accounting Officer",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

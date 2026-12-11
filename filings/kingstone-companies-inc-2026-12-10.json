@@ -1,0 +1,28 @@
+{
+  "company": "KINGSTONE COMPANIES, INC.",
+  "ticker": "KINS",
+  "cik": "0000033992",
+  "state": "NY",
+  "city": "Kingston",
+  "filing_date": "2026-12-10",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/33992/000102177126000124/kins-20261210.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/33992/000102177126000124/0001021771-26-000124-index.htm",
+  "accession": "0001021771-26-000124",
+  "section_file": "kingstone-companies-inc-2026-12-10.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Victor Brodsky",
+      "role": "Chief Accounting Officer",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

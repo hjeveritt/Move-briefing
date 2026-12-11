@@ -1,0 +1,37 @@
+{
+  "company": "Horizon Technology Finance Corp",
+  "ticker": "HRZN",
+  "cik": "0001487428",
+  "state": "CT",
+  "city": "Farmington",
+  "filing_date": "2026-12-09",
+  "form": "8-K",
+  "items": [
+    "5.02",
+    "9.01"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1487428/000143774926039253/hrzn20261207_8k.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1487428/000143774926039253/0001437749-26-039253-index.htm",
+  "accession": "0001437749-26-039253",
+  "section_file": "horizon-technology-finance-corp-2026-12-09.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Ronald A. Holinsky",
+      "role": "Chief Legal Officer",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 10,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "John C. Bombara",
+      "role": "Chief Compliance Officer",
+      "direction": "leaving",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

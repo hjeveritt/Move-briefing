@@ -1,0 +1,36 @@
+{
+  "company": "Clearwater Paper Corp",
+  "ticker": "CLW",
+  "cik": "0001441236",
+  "state": "WA",
+  "city": "Spokane",
+  "filing_date": "2026-12-09",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1441236/000162828026078173/clw-20261204.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1441236/000162828026078173/0001628280-26-078173-index.htm",
+  "accession": "0001628280-26-078173",
+  "section_file": "clearwater-paper-corp-2026-12-09.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Steve M. Bowden",
+      "role": "President",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Mark C. Butryn",
+      "role": "unknown",
+      "direction": "joining",
+      "effective_date": null,
+      "score": 4,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

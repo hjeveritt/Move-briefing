@@ -1,0 +1,44 @@
+{
+  "company": "CASELLA WASTE SYSTEMS INC",
+  "ticker": "CWST",
+  "cik": "0000911177",
+  "state": "VT",
+  "city": "Rutland",
+  "filing_date": "2026-12-04",
+  "form": "8-K",
+  "items": [
+    "5.02"
+  ],
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/911177/000091117726000063/cwst-20261130.htm",
+  "filing_index_url": "https://www.sec.gov/Archives/edgar/data/911177/000091117726000063/0000911177-26-000063-index.htm",
+  "accession": "0000911177-26-000063",
+  "section_file": "casella-waste-systems-inc-2026-12-04.txt",
+  "section_found": true,
+  "people": [
+    {
+      "name": "Edmond R. Coletta",
+      "role": "President and Chief Executive Officer",
+      "direction": "unclear",
+      "effective_date": null,
+      "score": 2,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Bradford J. Helgeson",
+      "role": "President and Chief Executive Officer",
+      "direction": "unclear",
+      "effective_date": null,
+      "score": 2,
+      "note": "auto-detected, verify"
+    },
+    {
+      "name": "Shelley E. Sayward",
+      "role": "Executive Vice President and Chief Financial Officer",
+      "direction": "unclear",
+      "effective_date": null,
+      "score": 2,
+      "note": "auto-detected, verify"
+    }
+  ],
+  "extraction_note": "People, roles, directions and dates are auto-detected, verify against the filing."
+}

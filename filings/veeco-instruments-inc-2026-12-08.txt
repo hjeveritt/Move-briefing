@@ -1,0 +1,47 @@
+VEECO INSTRUMENTS INC (VECO) - 8-K filed 2026-12-08
+Source: https://www.sec.gov/Archives/edgar/data/103145/000110465926135592/tm2631507d1_8k.htm
+
+Item 5.02.
+
+Departure of Directors or Certain Officers; Election of Directors;
+Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.
+
+As previously announced, on September 30, 2025, Veeco Instruments Inc.,
+a Delaware corporation (the “Company”) entered into an Agreement and Plan of Merger (the “Merger Agreement”)
+by and among the Company, Axcelis Technologies, Inc., a Delaware corporation (“Axcelis”), and Victory Merger Sub, Inc.,
+Delaware corporation and a direct wholly owned subsidiary of Axcelis (“Merger Sub”), pursuant to which, subject to
+the terms and conditions set forth therein, Merger Sub will be merged with and into the Company, with the Company surviving such merger
+as a wholly owned subsidiary of Axcelis (the “Merger”).
+
+On December 8, 2026, the Company entered into a letter agreement (the
+“Letter Agreement”) with Peter Porshnev, Ph.D., the Company’s Senior Vice President, Chief Technology Officer
+and Digital Solutions, providing for retention incentive arrangements to incentivize Dr. Porshnev to remain employed through the closing
+of the Merger or the termination of the Merger Agreement, and for one year thereafter. The Letter Agreement provides for the following:
+
+· A cash award equal to $1,000,000 earned and paid in two installments:
+
+o $500,000, paid in the next regular payroll following: (i) the closing date of the Merger or (ii) the
+date on which the Merger Agreement is terminated pursuant to its terms, whichever first occurs; and
+
+o $500,000, paid in the next regular payroll following the first anniversary of: (i) the closing date of the Merger or (ii) the date
+on which the Merger Agreement is terminated pursuant to its terms, whichever first occurs.
+
+· A restricted stock unit award valued at $1,000,000 under the Veeco Instruments 2019 Stock Incentive Plan, which restricted stock units
+were granted on December 3, 2026 and will vest on the earlier of the first anniversary of: (i) the closing date of the Merger or (ii)
+the date on which the Merger Agreement is terminated pursuant to its terms, subject in each case to Dr. Porshnev’s continued employment
+with the Company (or its successor, as applicable) through such date.
+
+To earn the foregoing incentives, Dr. Porshnev must generally (i) remain
+employed by the Company or the successor company, as applicable, until such incentive is earned, (ii) devote his full-time working hours
+to employment with the Company or the successor company, as applicable and (iii) perform his job responsibilities and any other duties
+that may be assigned in good faith and to the best of his abilities. However, if Dr. Porshnev’s employment with the Company or its
+successor is terminated by the Company or its successor other than for Cause (as defined in the Company’s Amended and Restated Senior
+Executive Change in Control Policy, as amended from time to time (the “CIC Policy”)), the foregoing cash award shall
+become payable and the restricted stock unit award shall vest, subject to Dr. Porshnev’s execution and non-revocation of a general
+release of claims in a form acceptable to the Company or its successor, as applicable. The Letter Agreement also reflects Dr. Porshnev’s
+right to terminate his employment with the Company’s successor company effective one year following the consummation of the Merger,
+in which case he would be entitled to severance benefits under the CIC Policy, subject to the terms thereof.
+
+The foregoing summary of the Letter Agreement does not purport to be
+complete and is qualified in its entirety by reference to the Letter Agreement, a copy of which is attached as Exhibit 10.1 hereto and
+is incorporated herein by reference.
