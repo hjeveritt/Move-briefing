@@ -2,7 +2,7 @@
 
 Usage:
   python moves.py fetch   [--days 7] [--state MO] [--refresh]   # print a table
-  python moves.py extract [--days 7] [--state MO] [--refresh]   # also save filings/*.txt + *.json
+  python moves.py extract [--days 7] [--state MO] [--refresh] [--enrich]   # also save filings/*.txt + *.json
 """
 import argparse
 import datetime as dt
@@ -12,6 +12,8 @@ from pathlib import Path
 
 import edgar
 import extract
+import proxy
+import website
 
 FILINGS_DIR = Path(__file__).parent / "filings"
 
@@ -92,8 +94,10 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60]
 
 
-def extract_filing(f, refresh=False):
-    """Download one 8-K, save its Item 5.02 section (.txt) and metadata + guesses (.json)."""
+def extract_filing(f, refresh=False, enrich=False):
+    """Download one 8-K, save its Item 5.02 section (.txt) and metadata + guesses (.json).
+
+    With enrich, add each officer's row from the latest proxy's Summary Compensation Table."""
     info = company_info(f["cik"])
     raw = edgar.get(f["url"], refresh=refresh).decode("utf-8", "replace")
     text = extract.html_to_text(raw)
@@ -106,6 +110,9 @@ def extract_filing(f, refresh=False):
             base += "-" + f["accession"][-6:]  # second filing from the same company on the same day
 
     people = extract.guess_people(section) if section else []
+    officers = [p for p in people if p["role"] != "director"]  # directors aren't in the Summary Compensation Table
+    if enrich and officers:
+        proxy.enrich(f["cik"], officers)
     meta = {
         "company": info["company"] or f["company"],
         "ticker": info["ticker"] or f["ticker"],
@@ -130,20 +137,27 @@ def extract_filing(f, refresh=False):
     return meta
 
 
-def run_extract(rows, refresh=False):
+def run_extract(rows, refresh=False, enrich=False):
     FILINGS_DIR.mkdir(exist_ok=True)
     print(f"Extracting {len(rows)} filing(s) into {FILINGS_DIR}/ ...")
-    print(f"{'FILED':10}  {'COMPANY':30}  {'PERSON':24}  {'ROLE':32}  DIRECTION")
+    pay_col = f"  {'PROXY TOTAL PAY':18}" if enrich else ""
+    print(f"{'FILED':10}  {'COMPANY':30}  {'PERSON':24}  {'ROLE':32}  {'DIRECTION':22}{pay_col}")
     for f in rows:
         try:
-            meta = extract_filing(f, refresh)
+            meta = extract_filing(f, refresh, enrich)
         except Exception as e:  # one bad filing shouldn't stop the run
             print(f"{f['filed']:10}  {f['company'][:30]:30}  ERROR: {e}")
             continue
         people = meta["people"] or [{"name": "(not detected)", "role": "", "direction": ""}]
         for i, p in enumerate(people):
             co = meta["company"][:30] if i == 0 else ""
-            print(f"{meta['filing_date'] if i == 0 else '':10}  {co:30}  {p['name'][:24]:24}  {p['role'][:32]:32}  {p['direction']}")
+            pay = ""
+            if enrich:
+                pp = p.get("proxy_pay") or {}
+                unit = " thousand" if pp.get("units") else ""
+                pay = f"  ${pp['total']}{unit} (FY{pp['fiscal_year']})" if pp.get("total") else "  -"
+            print(f"{meta['filing_date'] if i == 0 else '':10}  {co:30}  {p['name'][:24]:24}  {p['role'][:32]:32}  "
+                  f"{p['direction']:22}{pay}")
     print(f"\nSaved to {FILINGS_DIR}/  (all people/roles/directions are {extract.NOTE})")
 
 
@@ -155,9 +169,81 @@ def print_table(rows):
     print(f"\n{len(rows)} filing(s) with Item 5.02")
 
 
+BRIEFINGS_DIR = Path("briefings")
+# EDGAR uses codes, not states, for non-US business addresses.
+EDGAR_COUNTRIES = {"L2": "Ireland", "N8": "Malaysia", "K3": "Hong Kong", "D8": "Bermuda", "E9": "Cayman Islands",
+                   "A1": "Canada (AB)", "A6": "Canada (ON)", "F4": "China", "L3": "Israel", "X0": "United Kingdom"}
+META_RE = re.compile(r"<!-- briefing: (\{.*?\}) -->")
+
+INDEX_TEMPLATE = """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Move Briefing (beta)</title>
+<style>
+ body{{font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;margin:2rem auto;max-width:72rem;padding:0 1rem;color:#1d1d1f}}
+ h1{{font-size:1.5rem;margin:0 0 .25rem}} .note{{color:#555;margin:.25rem 0 1rem}}
+ .bar{{display:flex;gap:.5rem;margin:1rem 0}} input,select{{font:inherit;padding:.35rem .5rem}}
+ input{{flex:1}} table{{border-collapse:collapse;width:100%}}
+ th,td{{text-align:left;padding:.4rem .5rem;border-bottom:1px solid #e3e3e3;vertical-align:top}}
+ th{{cursor:pointer;user-select:none;background:#f6f6f7;position:sticky;top:0}} th:after{{content:" \\2195";color:#aaa}}
+ td.small,div.small{{color:#555;font-size:.9em}} a{{color:#0b57d0}} td:first-child{{white-space:nowrap}}
+</style></head><body>
+<h1>Move Briefing (beta)</h1>
+<p class="note">{count} briefings on senior executive moves from SEC 8-K Item 5.02 filings ({first} to {last}).
+Public SEC data only. Every fact links to its filing; pay figures not in the filing are marked "not disclosed".
+Draft outreach in each briefing is <b>for compliance review</b> and is never sent automatically.</p>
+<div class="bar"><input id="q" placeholder="Filter by company, person or role" oninput="f()">
+<select id="st" onchange="f()"><option value="">All states</option>{states}</select></div>
+<table id="t"><thead><tr><th>Filed</th><th>Company</th><th>Person</th><th>Role</th><th>Move</th><th>State</th><th>Links</th></tr></thead>
+<tbody>
+{rows}
+</tbody></table>
+<script>
+function f(){{var q=document.getElementById('q').value.toLowerCase(),s=document.getElementById('st').value;
+ document.querySelectorAll('#t tbody tr').forEach(function(r){{
+  r.style.display=(r.textContent.toLowerCase().indexOf(q)>-1&&(!s||r.dataset.state===s))?'':'none';}});}}
+document.querySelectorAll('#t th').forEach(function(th,i){{var asc=true;th.onclick=function(){{
+ var b=document.querySelector('#t tbody'),rs=Array.prototype.slice.call(b.rows);
+ rs.sort(function(x,y){{var a=x.cells[i].textContent,c=y.cells[i].textContent;return asc?a.localeCompare(c):c.localeCompare(a);}});
+ asc=!asc;rs.forEach(function(r){{b.appendChild(r);}});}};}});
+</script></body></html>
+"""
+
+
+def build_index(out="index.html"):
+    """Build index.html listing every briefing in briefings/ (reads each file's meta comment)."""
+    from html import escape
+    items = []
+    for md in sorted(BRIEFINGS_DIR.glob("*.md")):
+        m = META_RE.search(md.read_text(encoding="utf-8"))
+        if m:
+            items.append((json.loads(m.group(1)), md))
+    if not items:
+        raise SystemExit(f"no briefings found in {BRIEFINGS_DIR}/")
+    items.sort(key=lambda x: (x[0]["filed"], x[0]["company"].lower(), x[0]["person"]), reverse=True)
+    rows = []
+    for b, md in items:
+        b["state"] = EDGAR_COUNTRIES.get(b.get("state") or "", b.get("state") or "")
+        company = escape(b["company"]) + (f' ({escape(b["ticker"])})' if b.get("ticker") else "")
+        rows.append(
+            f'<tr data-state="{escape(b["state"] or "")}"><td>{b["filed"]}</td><td>{company}</td>'
+            f'<td><a href="{md.as_posix()}">{escape(b["person"])}</a></td><td>{escape(b["role"])}</td>'
+            f'<td>{escape(b["direction"])}<div class="small">{escape(b["headline"])}</div></td>'
+            f'<td>{escape(b["state"] or "")}</td>'
+            f'<td class="small"><a href="{md.as_posix()}">briefing</a> · <a href="{escape(b["filing_url"])}">8-K</a></td></tr>')
+    states = sorted({b["state"] for b, _ in items if b.get("state")})
+    dates = sorted(b["filed"] for b, _ in items)
+    Path(out).write_text(INDEX_TEMPLATE.format(
+        count=len(items), first=dates[0], last=dates[-1], rows="\n".join(rows),
+        states="".join(f'<option value="{escape(s)}">{escape(s)}</option>' for s in states)), encoding="utf-8")
+    print(f"Wrote {out} with {len(items)} briefings")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("index", help="build index.html from the briefings/ folder")
+    sub.add_parser("site", help="build the website site/index.html from the briefings/ folder")
     for cmd, help_ in [("fetch", "list recent 8-K Item 5.02 filings"),
                        ("extract", "save Item 5.02 text + JSON for each filing to filings/")]:
         f = sub.add_parser(cmd, help=help_)
@@ -165,8 +251,15 @@ def main():
         f.add_argument("--state", help="two-letter business-address state, e.g. MO")
         f.add_argument("--company", help="only companies whose name contains this text, e.g. bellring")
         f.add_argument("--refresh", action="store_true", help="ignore cache and re-download")
+        if cmd == "extract":
+            f.add_argument("--enrich", action="store_true",
+                           help="add officers' Summary Compensation Table row from the latest DEF 14A proxy")
     args = ap.parse_args()
 
+    if args.cmd == "index":
+        return build_index()
+    if args.cmd == "site":
+        return website.build_site()
     rows = fetch_502(args.days, args.refresh)
     if args.company:
         rows = [r for r in rows if args.company.lower() in r["company"].lower()]
@@ -175,7 +268,7 @@ def main():
     if args.cmd == "fetch":
         print_table(rows)
     else:
-        run_extract(rows, args.refresh)
+        run_extract(rows, args.refresh, args.enrich)
 
 
 if __name__ == "__main__":
